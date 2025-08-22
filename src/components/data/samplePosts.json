@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "user": { "id": 11, "name": "Maidy" },
+    "content": "Just learned about async/await in JavaScript! Makes life so much easier ⏳ #JavaScript #Async",
+    "image":null,
+    "likes": 42,
+    "comments": []
+  },
+  {
+    "id": 2,
+    "user": { "id": 2, "name": "Menna" },
+    "content": "Built my first responsive layout using Tailwind CSS. Feels awesome! 🎨 #TailwindCSS #Frontend",
+    "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f",
+    "timestamp": "2 hours ago",
+    "likes": 38,
+    "comments": []
+  },
+  {
+    "id": 3,
+    "user": { "id": 3, "name": "Marium" },
+    "content": "Experimenting with React hooks today. useEffect is my new best friend! 🔄 #ReactJS #Hooks",
+    "image": null,
+    "timestamp": "3 hours ago",
+    "likes": 55,
+    "comments": []
+  },
+  {
+    "id": 4,
+    "user": { "id": 4, "name": "Amira" },
+    "content": "Debugging CSS grid layouts can be tricky but rewarding 🖼️ #CSS #WebDesign",
+    "image": null,
+    "timestamp": "4 hours ago",
+    "likes": 28,
+    "comments": []
+  },
+  {
+    "id": 5,
+    "user": { "id": 5, "name": "Tasnem" },
+    "content": "Just set up a Node.js backend with Express. API ready! 🚀 #NodeJS #Backend",
+    "image": null,
+    "timestamp": "5 hours ago",
+    "likes": 33,
+    "comments": ["awesome!"]
+  },
+  {
+    "id": 6,
+    "user": { "id": 1, "name": "Maram" },
+    "content": "Learning about JWT authentication today. Security is key 🔑 #Auth #WebDev",
+    "image": null,
+    "timestamp": "6 hours ago",
+    "likes": 25,
+    "comments": []
+  },
+  {
+    "id": 7,
+    "user": { "id": 2, "name": "Maisaa" },
+    "content": "Exploring TypeScript for type safety. Loving it! 🏆 #TypeScript #JavaScript",
+    "image": "https://images.pexels.com/photos/1229861/pexels-photo-1229861.jpeg",
+    "timestamp": "7 hours ago",
+     "likes": 47,
+    "comments": []
+    
+   
+  },
+  {
+    "id": 8,
+    "user": { "id": 3, "name": "Rawan" },
+    "content": "Trying out GraphQL queries for the first time. Data fetching simplified! 📡 #GraphQL #APIs",
+    "image": null,
+    "timestamp": "1 day ago",
+     "likes": 47,
+    "comments": []
+  },
+  {
+    "id": 9,
+    "user": { "id": 4, "name": "khadija" },
+    "content": "Hosting my React app on Vercel. Deployment is painless! 🌐 #Vercel #ReactJS",
+    "image": null,
+    "timestamp": "2 days ago",
+    "likes": 47,
+    "comments": []
+  },
+  {
+    "id": 10,
+    "user": { "id": 5, "name": "Toka" },
+    "content": "Building a portfolio website with Next.js. Feeling productive! 🖥️ #NextJS #Frontend",
+    "image": null,
+    "timestamp": "3 days ago",
+    "likes": 52,
+    "comments": []
+  }
+]
